@@ -1,0 +1,33 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the website language to Kazakh Russian or English,high,1
+FR-02,FR,,Visitor can read the student's introduction and education,high,1
+FR-03,FR,,Visitor can view subjects and learning portfolio,medium,1
+FR-04,FR,,Visitor can view projects and technical skills,high,1
+FR-05,FR,,Visitor can view activities hobbies and achievements,medium,1
+FR-06,FR,,Visitor can view future plans,medium,1
+FR-07,FR,,Visitor can find professional contact links,high,1
+FR-08,FR,,Visitor can read the privacy statement,high,1
+NFR-01,NFR,,Website must support Kazakh Russian and English without missing essential content,high,1
+NFR-02,NFR,,Website must be responsive and have no horizontal scrolling at 375 px width,high,2
+NFR-03,NFR,,Website must use semantic HTML and accessible navigation,high,2
+NFR-04,NFR,,Website must protect personal information and contain no secrets,high,1
+NFR-05,NFR,,Website must load essential content without broken links or missing assets,high,2
+NFR-06,NFR,,Website code must be readable maintainable and understandable by the student,medium,2
+US-01,US,FR-01,"As a visitor I want to switch the website language so that I can read it in my preferred language",high,1
+AC-01,AC,US-01,"Given the home page When I select Kazakh Then the essential content is displayed in Kazakh",high,1
+AC-02,AC,US-01,"Given the home page When I select Russian or English Then the essential content and HTML lang attribute update correctly",high,1
+US-02,US,FR-02,"As a visitor I want to learn about the student so that I can understand their academic background",high,1
+AC-03,AC,US-02,"Given the website When I open the introduction section Then I can read the student's introduction",high,1
+AC-04,AC,US-02,"Given the website When I open the education section Then I can find the university and study program",high,1
+US-03,US,FR-03,"As a visitor I want to view the learning portfolio so that I can understand what the student has studied",medium,1
+AC-05,AC,US-03,"Given the website When I open the subjects section Then I can see selected subjects or learning topics",medium,1
+AC-06,AC,US-03,"Given the website When I view the learning portfolio Then the content is readable in all three languages",medium,2
+US-04,US,FR-04,"As a recruiter I want to view projects and technical skills so that I can evaluate the student's experience",high,1
+AC-07,AC,US-04,"Given the website When I open the projects section Then I can view the student's real educational projects",high,1
+AC-08,AC,US-04,"Given a project with a public repository When I select its link Then the repository opens correctly",medium,2
+US-05,US,FR-05,"As a visitor I want to learn about the student's activities and interests so that I can know more about them",medium,1
+AC-09,AC,US-05,"Given the website When I open the activities section Then I can view the student's hobbies or activities",medium,1
+AC-10,AC,US-05,"Given the website When I view achievements Then all displayed achievements are accurate and verified",high,2
+US-06,US,FR-07,"As a visitor I want to find a professional contact method so that I can contact the student safely",high,1
+AC-11,AC,US-06,"Given the website When I open the contact section Then I can find at least one appropriate professional link",high,1
+AC-12,AC,US-06,"Given the website When I open the privacy statement Then I can understand what personal information is published",high,2

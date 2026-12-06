@@ -1,0 +1,27 @@
+
+flowchart LR
+    Visitor(["Visitor"])
+
+    subgraph Portfolio["Personal Portfolio Website"]
+        UC1(["View Introduction"])
+        UC2(["View Education"])
+        UC3(["View Subjects and Skills"])
+        UC4(["View Projects"])
+        UC5(["View Activities"])
+        UC6(["View Future Plans"])
+        UC7(["Switch Language"])
+        UC8(["View Contact Information"])
+        UC9(["Open GitHub Profile"])
+        UC10(["Read Privacy Information"])
+    end
+
+    Visitor --> UC1
+    Visitor --> UC2
+    Visitor --> UC3
+    Visitor --> UC4
+    Visitor --> UC5
+    Visitor --> UC6
+    Visitor --> UC7
+    Visitor --> UC8
+    Visitor --> UC9
+    Visitor --> UC10

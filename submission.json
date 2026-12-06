@@ -1,18 +1,19 @@
-{
-  "student_id": "24B031909",
-  "full_name": "Ramazan Myngbay",
-  "group": "Tue, 16-19",
-  "site_url": "",
-  "repo_url": "https://github.com/RamazanMNB/tsis01-24B031909",
-  "release_tag": "v1.0",
-  "commit_sha": "db1ce19e8b21b29397bd3b02e2f1d04585fb303f",
-  "vibe_platform": "Claude Code",
-  "vibe_project_url": "",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
-  "has_auth": false,
-  "known_limitations": []
+﻿{
+    "student_id":  "24B031909",
+    "full_name":  "Ramazan Myngbay",
+    "group":  "Tue, 16-19",
+    "site_url":  "https://ramazan-portfolio.infinityfreeapp.com",
+    "repo_url":  "https://github.com/RamazanMNB/tsis01-24B031909",
+    "release_tag":  "v1.0",
+    "vibe_platform":  "Claude Code",
+    "vibe_project_url":  "",
+    "languages":  [
+                      "kk",
+                      "ru",
+                      "en"
+                  ],
+    "has_auth":  false,
+    "known_limitations":  [
+
+                          ]
 }

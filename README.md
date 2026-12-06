@@ -4,7 +4,7 @@
 
 - **Full name:** Ramazan Myngbay
 - **Student ID:** 24B031909
-- **Group:** Not specified
+- **Group:** Tue, 16-19
 - **Practical class:** Tuesday, 16:00–19:00
 
 ## Links
